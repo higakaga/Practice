@@ -87,8 +87,8 @@ struct Node{
 ## LIFO (후입선출)
 ### 시스템 콜 스택(함수 관리), Undo/Redo, 수식 계산, DFS
 Push, Pop은 모두 top에서. <br>
-배열 기반 [구현](https://github.com/higakaga/Practice/Structure_practice/stack/stack_by_ll.c) <br>
-연결 리스트 기반 [구현](https://github.com/higakaga/Practice/Structure_practice/stack/stack_by_ll.c)<br>
+배열 기반 [구현](https://github.com/higakaga/Practice/tree/main/Structure_practice/stack/stack_by_ll.c) <br>
+연결 리스트 기반 [구현](https://github.com/higakaga/Practice/tree/main/Structure_practice/stack/stack_by_ll.c)<br>
 ### 시간복잡도
 - Push : O(1)
 - Pop : O(1)
@@ -101,8 +101,8 @@ Push, Pop은 모두 top에서. <br>
 ## FIFO (선입선출)
 ### 프로세스 스케줄링, 버퍼 관리(네트워크, I/O), BFS
 Enqueue는 rear에서, Dequeue는 front에서. <br>
-배열 기반 [구현](https://github.com/higakaga/Practice/Structure_practice/queue/queue_by_array.c)<br>
-연결 리스트 기반 [구현](https://github.com/higakaga/Practice/Structure_practice/queue/queue_by_ll.c) <br>
+배열 기반 [구현](https://github.com/higakaga/Practice/tree/main/Structure_practice/queue/queue_by_array.c)<br>
+연결 리스트 기반 [구현](https://github.com/higakaga/Practice/tree/main/Structure_practice/queue/queue_by_ll.c) <br>
 Circular Queue -> 공간 낭비 해결
 **Deque** (Double-Ended Queue) : 앞/뒤에서 삽입/삭제 가능. <br>
 **Priority Queue** : 우선순위 높은 원소 먼저 처리 (힙으로 구현).
@@ -120,8 +120,8 @@ Circular Queue -> 공간 낭비 해결
 ### 계층 데이터 표현(조직도, 파일 시스템), 탐색(DB Index, 검색), Heap, Trie(문자열 탐색 최적화)
 Node와 Edge로 구성 <br>
 Root, Parent/Child, Leaf, Subtree, ... <br>
-**이진 트리([Binary Tree](https://github.com/higakaga/Practice/Structure_practice/tree/binary_tree.c))** : 각 노드가 최대 2개의 자식을 가짐. <br>
-**이진 탐색 트리([BST](https://github.com/higakaga/Practice/Structure_practice/tree/binary_search_tree.c))** : 왼쪽 < 루트 < 오른쪽 규칙.
+**이진 트리([Binary Tree](https://github.com/higakaga/Practice/tree/main/Structure_practice/tree/binary_tree.c))** : 각 노드가 최대 2개의 자식을 가짐. <br>
+**이진 탐색 트리([BST](https://github.com/higakaga/Practice/tree/main/Structure_practice/tree/binary_search_tree.c))** : 왼쪽 < 루트 < 오른쪽 규칙.
 ### 시간복잡도
 - Search : 평균 O(logN), 최악 O(N) (편향 트리)
 - Insert : 평균 O(logN), 최악 O(N)
@@ -136,5 +136,5 @@ Root, Parent/Child, Leaf, Subtree, ... <br>
 방향 그래프 Directed / 무방향 그래프 Undirected <br>
 가중치 그래프 Weighted <br>
 희소 그래프 Sparse, 밀집 그래프 Dense <br>
-**인접 행렬([Adjacency Matrix](https://github.com/higakaga/Practice/Structure_practice/graph/adjacency_matrix.c))** <br>
-**인접 리스트([Adjacency List](https://github.com/higakaga/Practice/Structure_practice/graph/adjacency_list.c))** <br>
+**인접 행렬([Adjacency Matrix](https://github.com/higakaga/Practice/tree/main/Structure_practice/graph/adjacency_matrix.c))** <br>
+**인접 리스트([Adjacency List](https://github.com/higakaga/Practice/tree/main/Structure_practice/graph/adjacency_list.c))** <br>
